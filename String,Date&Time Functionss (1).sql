@@ -1,0 +1,31 @@
+select * from ELECTRONICS_SALES;
+select upper(product)from ELECTRONICS_SALES;
+select distinct upper(product) from ELECTRONICS_SALES;
+select LOWER(CATEGORY)from ELECTRONICS_SALES;
+select distinct LOWER(CATEGORY) from ELECTRONICS_SALES;
+SELECT LENGTH(CATEGORY)FROM ELECTRONICS_SALES;
+SELECT CONCAT(CUSTOMER," is from ",CITY)FROM ELECTRONICS_SALES;
+select substring(category,2,4)from ELECTRONICS_SALES;
+select left(city,4)from ELECTRONICS_SALES;
+select right(city,3)from ELECTRONICS_SALES;
+select trim("    Shibila "); 
+select ltrim("       cp   ");
+select rtrim("shibia                 ");
+select replace(category,"A","@")from ELECTRONICS_SALES;
+SELECT REVERSE(PRODUCT)FROM electronics_sales;
+SELECT INSTR(category,"S") FROM electronics_sales;
+select now();
+select curdate();
+select curtime();
+show tables;
+select year(date)from electronics_sales;  #date vechitt kodkknam
+select month(date)from electronics_sales;
+select day(date)from electronics_sales;
+select dayname(date) from electronics_sales;
+select monthname(date)from electronics_sales;
+select datediff(date1,date2)from electronics_sales;
+select datediff("2025-6-12","2026-8-2");
+select date_add("2026-11=12",interval 10 month);
+select date_sub("2026-11-12",interval 13 month); 
+select last_day("2026-11-12");
+
