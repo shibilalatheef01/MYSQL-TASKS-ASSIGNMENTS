@@ -1,5 +1,4 @@
-# MYSQL-TASKS-ASSIGNMENTS
-SQL practice tasks, assignments, and query exercises using MySQL.
+
 # SQL Assignments & Practice
 
 ## About This Repository
